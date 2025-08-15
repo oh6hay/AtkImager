@@ -1,0 +1,11 @@
+{
+  "dependencies": [
+    {
+      "name": "zlib",
+      "default-features": false
+    }
+  ],
+  "vcpkg-configuration": {
+    "default-triplet": "x64-windows-static"
+  }
+}
