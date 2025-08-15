@@ -1,6 +1,6 @@
 # AtkImager
 
-This is a horrible live disk imager for Windwos. The code is AI generated.
+This is a horrible live disk imager for Windows. The code is AI generated.
 
 ## How to build
 
